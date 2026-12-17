@@ -5,6 +5,13 @@ A machine learning-based web application built with Python and Streamlit to anal
 
 The project uses the UCI Student Performance datasets and compares multiple regression algorithms to estimate students' final grades.
 
+
+## 🖥️ Application Preview
+
+### Student Performance Dashboard
+
+![Student Performance Dashboard](screenshots/dashboard.webp)
+
 ---
 
 ## 🚀 Key Features
